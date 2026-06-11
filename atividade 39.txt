@@ -1,0 +1,6 @@
+
+   SELECT *
+   FROM OrderDetails
+   WHERE OrderID < 100 
+   AND ProductID BETWEEN 10 AND 100
+   ORDER BY OrderDetailID;
